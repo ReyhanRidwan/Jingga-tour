@@ -1,0 +1,6 @@
+{
+  "name": "Jingga Tour",
+  "description": "A highly polished, modern travel agency landing page for Jingga Tour, helping visitors explore and book the perfect Bali and Yogyakarta holiday experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
