@@ -8,7 +8,7 @@ interface HeroProps {
 
 const HERO_IMAGES = [
   {
-    url: '/images/hero_bali_1782818190522.jpg',
+    url: '/src/assets/images/hero_bali_1782818190522.jpg',
     caption: 'Tebing dramatis Nusa Penida'
   },
   {
@@ -16,15 +16,15 @@ const HERO_IMAGES = [
     caption: 'Kemegahan Candi Borobudur Yogyakarta'
   },
   {
-    url: '/images/uluwatu_1782818244922.jpg',
+    url: '/src/assets/images/uluwatu_1782818244922.jpg',
     caption: 'Sunset romantis di Tebing Uluwatu'
   },
   {
-    url: 'https://images.unsplash.com/photo-1626125316315-0819ef3e6ffb?auto=format&fit=crop&w=1200&q=80',
+    url: 'https://res.cloudinary.com/di6ziqvtp/image/upload/v1783260527/df4b701d-7590-4c0b-825a-9a947c63330c.png',
     caption: 'Keindahan Candi Prambanan Yogyakarta'
   },
   {
-    url: '/images/bedugul_1782818217106.jpg',
+    url: '/src/assets/images/bedugul_1782818217106.jpg',
     caption: 'Keindahan mistis Danau Beratan Bedugul'
   }
 ];

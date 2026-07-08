@@ -12,7 +12,7 @@ export default function CTA({ onContactClick }: CTAProps) {
       {/* Background Image of Besakih Temple at Sunset */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/cta_bg_1782818345430.jpg"
+          src="/src/assets/images/cta_bg_1782818345430.jpg"
           alt="Sunset over Balinese Pura Temple"
           className="w-full h-full object-cover filter brightness-[0.3] scale-105"
           referrerPolicy="no-referrer"

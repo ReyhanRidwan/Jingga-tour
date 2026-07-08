@@ -4,7 +4,7 @@ export const DESTINATIONS: Destination[] = [
   {
     id: 'nusa-penida',
     name: 'Nusa Penida',
-    image: '/images/hero_bali_1782818190522.jpg',
+    image: '/src/assets/images/hero_bali_1782818190522.jpg',
     description: 'Nusa Penida adalah pulau eksotis yang terkenal dengan tebing-tebing kapur raksasa yang dramatis, perairan biru turquoise yang jernih, dan pantai berpasir putih yang sangat memesona.',
     highlights: ['Kelingking Beach (T-Rex Cliff)', 'Broken Beach', 'Angel\'s Billabong', 'Crystal Bay'],
     bestTime: 'April - Oktober (Musim Kemarau)',
@@ -14,7 +14,7 @@ export const DESTINATIONS: Destination[] = [
   {
     id: 'nusa-dua',
     name: 'Nusa Dua',
-    image: '/images/nusa_dua_1782818205825.jpg',
+    image: '/src/assets/images/nusa_dua_1782818205825.jpg',
     description: 'Kawasan resor elit berkelas internasional dengan jajaran pantai yang tenang, air laut yang sangat bersih, pasir putih yang empuk, dan taman tropis yang sangat tertata rapi.',
     highlights: ['Pantai Geger', 'Water Blow', 'Tari Kecak Nusa Dua', 'Water Sports di Tanjung Benoa'],
     bestTime: 'Sepanjang tahun',
@@ -24,7 +24,7 @@ export const DESTINATIONS: Destination[] = [
   {
     id: 'bedugul',
     name: 'Bedugul',
-    image: '/images/bedugul_1782818217106.jpg',
+    image: '/src/assets/images/bedugul_1782818217106.jpg',
     description: 'Daerah pegunungan yang sejuk di Bali tengah, terkenal dengan danau vulkanik Beratan yang tenang dan pura ikonik Ulun Danu yang seolah terapung di atas permukaan air.',
     highlights: ['Pura Ulun Danu Beratan', 'Kebun Raya Eka Karya', 'Pasar Candi Kuning', 'Danau Buyan & Tamblingan'],
     bestTime: 'Juni - September (Suhu udara sangat sejuk)',
@@ -34,7 +34,7 @@ export const DESTINATIONS: Destination[] = [
   {
     id: 'handara-gate',
     name: 'Handara Gate',
-    image: '/images/handara_1782818227755.jpg',
+    image: '/src/assets/images/handara_1782818227755.jpg',
     description: 'Gerbang tradisional Bali yang megah dan sangat ikonik dengan latar belakang bukit-bukit hijau subur berselimut kabut mistis, menjadikannya salah satu spot foto paling populer.',
     highlights: ['Berfoto di Gerbang Ikonik', 'Padang Golf Handara', 'Hutan Lindung Sekitar', 'Hutan Pinus Pancasari'],
     bestTime: 'Pagi hari jam 06.00 - 08.00 (Menghindari antrean)',
@@ -44,7 +44,7 @@ export const DESTINATIONS: Destination[] = [
   {
     id: 'uluwatu',
     name: 'Uluwatu',
-    image: '/images/uluwatu_1782818244922.jpg',
+    image: '/src/assets/images/uluwatu_1782818244922.jpg',
     description: 'Pura luhur yang berdiri kokoh di puncak tebing karang setinggi 97 meter yang menjorok langsung ke Samudra Hindia, terkenal dengan pertunjukan Tari Kecak yang epik saat sunset.',
     highlights: ['Pura Luhur Uluwatu', 'Pertunjukan Tari Kecak & Api', 'Pantai Suluban (Single Fin)', 'Melihat Kera Liar yang Ramah'],
     bestTime: 'Sore hari jam 16.30 (Untuk menikmati Tari Kecak)',
@@ -54,7 +54,7 @@ export const DESTINATIONS: Destination[] = [
   {
     id: 'gwk',
     name: 'GWK',
-    image: '/images/gwk_1782818257139.jpg',
+    image: '/src/assets/images/gwk_1782818257139.jpg',
     description: 'Garuda Wisnu Kencana (GWK) Cultural Park adalah rumah bagi patung tembaga raksasa Dewa Wisnu menunggangi burung legendaris Garuda, salah satu patung tertinggi di dunia.',
     highlights: ['Patung GWK Setinggi 121 meter', 'Lotus Pond (Panggung Teater Terbuka)', 'Pertunjukan Seni Budaya Rutin', 'Pameran Ogoh-Ogoh'],
     bestTime: 'Sore hari (Udara tidak terlalu panas)',
@@ -64,7 +64,7 @@ export const DESTINATIONS: Destination[] = [
 ];
 
 export const TOUR_PACKAGES: TourPackage[] = [
-  // 1. Paket Tour Harian
+  // 1. Open Trip
   {
     id: 'nusa-dua-tour',
     name: 'NUSA DUA TOUR',
@@ -80,7 +80,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Bensin, Tol, & Parkir Sudah Termasuk',
       'Kunjungan: Pantai Geger, Water Blow, Tanjung Benoa'
     ],
-    image: '/images/nusa_dua_1782818205825.jpg',
+    image: '/src/assets/images/nusa_dua_1782818205825.jpg',
     rating: 4.8
   },
   {
@@ -98,7 +98,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Kunjungan: Kintamani Penelokan, Tegallalang Rice Terrace, Pura Tirta Empul',
       'Driver Ramah & Siap Bantu Foto-foto'
     ],
-    image: '/images/kintamani_1782818366002.jpg',
+    image: '/src/assets/images/kintamani_1782818366002.jpg',
     rating: 4.9
   },
   {
@@ -116,7 +116,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Kunjungan: Kelingking Beach, Broken Beach, Angel\'s Billabong, Crystal Bay',
       'Guide Lokal Lokal yang Ahli Mengambil Foto'
     ],
-    image: '/images/hero_bali_1782818190522.jpg',
+    image: '/src/assets/images/hero_bali_1782818190522.jpg',
     rating: 5.0
   },
   {
@@ -152,7 +152,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Driver Professional & Bensin',
       'Kunjungan: Pura Uluwatu, Pantai Suluban, Dinner Jimbaran'
     ],
-    image: 'https://images.unsplash.com/photo-1518548419070-2c5103072753?auto=format&fit=crop&w=800&q=80',
+    image: 'https://res.cloudinary.com/di6ziqvtp/image/upload/v1783259886/ff111fc5-420e-4677-8c71-19437f814b2a.png',
     rating: 4.9
   },
   {
@@ -169,11 +169,49 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Transportasi AC Privat + Bensin + Driver',
       'Kunjungan ke Monkey Forest Ubud & Pasar Seni Ubud'
     ],
-    image: 'https://images.unsplash.com/photo-1552608494-18ba4c759544?auto=format&fit=crop&w=800&q=80',
+    image: 'https://res.cloudinary.com/di6ziqvtp/image/upload/v1783259686/52e43830-db53-4994-bcdc-5f89d5ab2d81.png',
     rating: 4.8
   },
+  {
+    id: 'open-trip-bus-jogja',
+    name: 'OPEN TRIP JOGJA EXOTIC (BUS PARIWISATA)',
+    price: 850000,
+    category: 'harian',
+    type: 'Open Trip / Group',
+    duration: '3 Hari 2 Malam',
+    minPax: 1,
+    details: [
+      'Bus Pariwisata Executive AC (Double Glass Luxury Class)',
+      'Menginap 2 Malam di Hotel Nyaman Dekat Malioboro',
+      'Makan Sesuai Jadwal (Prasmanan Khas Jogja)',
+      'Tiket Masuk Candi Borobudur, Prambanan, & Heha Sky View',
+      'Tour Leader & Dokumentasi Foto Grup Profesional',
+      'Asuransi Perjalanan Selama Wisata'
+    ],
+    image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
+    rating: 4.9
+  },
+  {
+    id: 'open-trip-bus-bali',
+    name: 'OPEN TRIP BALI OVERLAND (BUS PARIWISATA)',
+    price: 1250000,
+    category: 'harian',
+    type: 'Open Trip / Group',
+    duration: '4 Hari 3 Malam',
+    minPax: 1,
+    details: [
+      'Bus Pariwisata Executive AC (Double Glass Luxury Class)',
+      'Hotel AC Nyaman Selama Perjalanan & di Bali',
+      'Makan Prasmanan Sepanjang Perjalanan',
+      'Tiket Penyeberangan Kapal Feri Ketapang - Gilimanuk PP',
+      'Kunjungan: Tanah Lot, Bedugul, Kuta, & Tanjung Benoa',
+      'Tour Leader Profesional, Driver Berpengalaman, & Asuransi'
+    ],
+    image: 'https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80',
+    rating: 4.9
+  },
 
-  // 2. Paket Tour Exclusive
+  // 2. Private Trip
   {
     id: 'honeymoon-romantic',
     name: 'HONEYMOON ROMANTIC ESCAPE 3D2N',
@@ -208,7 +246,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Sewa Perlengkapan Snorkeling & Perahu Tradisional',
       'Kunjungan Lengkap Barat & Timur Nusa Penida'
     ],
-    image: '/images/swing_1782818270952.jpg',
+    image: '/src/assets/images/swing_1782818270952.jpg',
     rating: 4.9
   },
   {
@@ -227,7 +265,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Rute: Bedugul, Kintamani, Ubud, Uluwatu, Tanah Lot',
       'Makan Siang & Malam di Tempat Terpilih'
     ],
-    image: '/images/handara_1782818227755.jpg',
+    image: '/src/assets/images/handara_1782818227755.jpg',
     rating: 5.0
   },
   {
@@ -246,45 +284,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Kunjungan Lengkap: Nusa Penida (1 Day), Bedugul, Uluwatu, Ubud',
       'Dokumentasi Foto Selama Trip'
     ],
-    image: '/images/atv_1782818283610.jpg',
-    rating: 4.9
-  },
-  {
-    id: 'open-trip-bus-jogja',
-    name: 'OPEN TRIP JOGJA EXOTIC (BUS PARIWISATA)',
-    price: 850000,
-    category: 'exclusive',
-    type: 'Open Trip / Group',
-    duration: '3 Hari 2 Malam',
-    minPax: 1,
-    details: [
-      'Bus Pariwisata Executive AC (Double Glass Luxury Class)',
-      'Menginap 2 Malam di Hotel Nyaman Dekat Malioboro',
-      'Makan Sesuai Jadwal (Prasmanan Khas Jogja)',
-      'Tiket Masuk Candi Borobudur, Prambanan, & Heha Sky View',
-      'Tour Leader & Dokumentasi Foto Grup Profesional',
-      'Asuransi Perjalanan Selama Wisata'
-    ],
-    image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
-    rating: 4.9
-  },
-  {
-    id: 'open-trip-bus-bali',
-    name: 'OPEN TRIP BALI OVERLAND (BUS PARIWISATA)',
-    price: 1250000,
-    category: 'exclusive',
-    type: 'Open Trip / Group',
-    duration: '4 Hari 3 Malam',
-    minPax: 1,
-    details: [
-      'Bus Pariwisata Executive AC (Double Glass Luxury Class)',
-      'Hotel AC Nyaman Selama Perjalanan & di Bali',
-      'Makan Prasmanan Sepanjang Perjalanan',
-      'Tiket Penyeberangan Kapal Feri Ketapang - Gilimanuk PP',
-      'Kunjungan: Tanah Lot, Bedugul, Kuta, & Tanjung Benoa',
-      'Tour Leader Profesional, Driver Berpengalaman, & Asuransi'
-    ],
-    image: 'https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80',
+    image: '/src/assets/images/atv_1782818283610.jpg',
     rating: 4.9
   },
 
@@ -304,7 +304,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Sangat Mewah untuk Tamu VIP atau Wedding',
       'Air Mineral Dingin Gratis di Dalam Mobil'
     ],
-    image: '/images/toyota_alphard_1782818305432.jpg',
+    image: '/src/assets/images/toyota_alphard_1782818305432.jpg',
     rating: 4.9
   },
   {
@@ -322,7 +322,7 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Termasuk Bensin, Tol, & Biaya Parkir',
       'Sempurna untuk Kebutuhan Bisnis atau Bulan Madu Mewah'
     ],
-    image: '/images/wedding_car_1782818377689.jpg',
+    image: '/src/assets/images/wedding_car_1782818377689.jpg',
     rating: 5.0
   },
   {
@@ -337,10 +337,10 @@ export const TOUR_PACKAGES: TourPackage[] = [
       'Termasuk Bahan Bakar (Bensin)',
       'Kapasitas Ideal untuk 3-4 Orang',
       'Mobil Kecil Lincah, Sangat Pas untuk Jalan Sempit Bali',
-      'Sangat Hemat and Nyaman untuk Pasangan',
+      'Sangat Hemat dan Nyaman untuk Pasangan',
       'Penjemputan Fleksibel Area Hotel Anda'
     ],
-    image: '/images/honda_brio_1782818317010.jpg',
+    image: '/src/assets/images/honda_brio_1782818317010.jpg',
     rating: 4.8
   }
 ];
@@ -378,7 +378,7 @@ export const REVIEWS: Review[] = [
 export const FAQS = [
   {
     q: 'Apakah harga sudah termasuk tiket masuk wisata?',
-    a: 'Ya, untuk semua Paket Tour Harian dan Paket Tour Exclusive, harga yang tercantum sudah ALL-IN termasuk tiket masuk objek wisata, tol, bensin, biaya driver, dan makan sesuai program. Tidak ada biaya tersembunyi!'
+    a: 'Ya, untuk semua Paket Open Trip dan Private Trip, harga yang tercantum sudah ALL-IN termasuk tiket masuk objek wisata, tol, bensin, biaya driver, dan makan sesuai program. Tidak ada biaya tersembunyi!'
   },
   {
     q: 'Bagaimana cara melakukan pembayaran?',

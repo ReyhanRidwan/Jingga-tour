@@ -24,14 +24,14 @@ export default function Packages({ onBookPackage }: PackagesProps) {
   const categories = [
     {
       id: 'harian' as const,
-      title: 'Paket Tour Harian',
-      desc: 'Maksimalin satu hari, pulang bawa seribu kenangan.',
+      title: 'Open Trip',
+      desc: 'Gabung seru dengan traveler lain! Hemat, praktis, dan penuh teman baru untuk petualangan Anda.',
       bgColor: 'bg-stone-50 border-stone-200'
     },
     {
       id: 'exclusive' as const,
-      title: 'Paket Tour Exclusive',
-      desc: 'Kalau satu hari terasa kurang, ini dia paket buat kamu yang mau beneran meresapi Bali.',
+      title: 'Private Trip',
+      desc: 'Eksklusif hanya untuk grup atau keluarga Anda. Bebas tentukan waktu dan nikmati kenyamanan privat maksimal.',
       bgColor: 'bg-stone-50 border-stone-200'
     },
     {

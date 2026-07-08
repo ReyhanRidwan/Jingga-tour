@@ -153,7 +153,7 @@ export default function App() {
               <div className="relative py-24 bg-stone-950 text-white text-center px-6 overflow-hidden">
                 <div className="absolute inset-0 z-0 opacity-40">
                   <img 
-                    src="/images/swing_1782818270952.jpg" 
+                    src="/src/assets/images/swing_1782818270952.jpg" 
                     alt="Swing Bali" 
                     className="w-full h-full object-cover"
                   />
@@ -196,24 +196,24 @@ export default function App() {
                   <div className="grid grid-cols-2 gap-4">
                     <div className="space-y-4">
                       <img 
-                        src="/images/hero_bali_1782818190522.jpg" 
+                        src="/src/assets/images/hero_bali_1782818190522.jpg" 
                         alt="Kelingking Beach" 
                         className="rounded-2xl shadow-md h-48 sm:h-64 w-full object-cover"
                       />
                       <img 
-                        src="/images/kintamani_1782818366002.jpg" 
+                        src="/src/assets/images/kintamani_1782818366002.jpg" 
                         alt="Kintamani Mountain" 
                         className="rounded-2xl shadow-md h-40 sm:h-48 w-full object-cover"
                       />
                     </div>
                     <div className="space-y-4 pt-8">
                       <img 
-                        src="/images/bali_friends_1782818331133.jpg" 
+                        src="/src/assets/images/bali_friends_1782818331133.jpg" 
                         alt="Happy Tourists" 
                         className="rounded-2xl shadow-md h-40 sm:h-48 w-full object-cover"
                       />
                       <img 
-                        src="/images/atv_1782818283610.jpg" 
+                        src="/src/assets/images/atv_1782818283610.jpg" 
                         alt="ATV Adventure" 
                         className="rounded-2xl shadow-md h-48 sm:h-64 w-full object-cover"
                       />
@@ -350,8 +350,8 @@ export default function App() {
                   <div className="flex flex-wrap gap-2 justify-center w-full md:w-auto">
                     {[
                       { id: 'all' as const, label: 'Semua' },
-                      { id: 'harian' as const, label: 'Tour Harian' },
-                      { id: 'exclusive' as const, label: 'Tour Exclusive' },
+                      { id: 'harian' as const, label: 'Open Trip' },
+                      { id: 'exclusive' as const, label: 'Private Trip' },
                       { id: 'mobil' as const, label: 'Sewa Mobil' }
                     ].map((tab) => (
                       <button
@@ -494,7 +494,7 @@ export default function App() {
               <div className="relative py-24 bg-stone-950 text-white text-center px-6 overflow-hidden">
                 <div className="absolute inset-0 z-0 opacity-40">
                   <img 
-                    src="/images/handara_1782818227755.jpg" 
+                    src="/src/assets/images/handara_1782818227755.jpg" 
                     alt="Handara Bali Gate" 
                     className="w-full h-full object-cover"
                   />
@@ -605,7 +605,7 @@ export default function App() {
                   </div>
                   <div className="relative h-64 sm:h-80 rounded-2xl overflow-hidden shadow-lg">
                     <img 
-                      src="/images/toyota_alphard_1782818305432.jpg" 
+                      src="/src/assets/images/toyota_alphard_1782818305432.jpg" 
                       alt="Premium safe car fleet" 
                       className="w-full h-full object-cover filter brightness-90"
                     />

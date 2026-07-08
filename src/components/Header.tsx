@@ -52,11 +52,14 @@ export default function Header({ onOpenBooking, onNavigate, activePage = 'home' 
           onClick={() => onNavigate('hero')}
           className="flex items-center gap-2.5 group focus:outline-none"
         >
-          <div className={`rounded-xl bg-gradient-to-tr from-amber-500 to-amber-600 flex items-center justify-center text-stone-950 shadow-md group-hover:rotate-12 transition-all ${
-            shouldBeSolid ? 'w-10 h-10' : 'w-8 h-8'
-          }`}>
-            <Compass size={shouldBeSolid ? 22 : 18} className="stroke-[2.5]" />
-          </div>
+          <img
+            src="https://res.cloudinary.com/di6ziqvtp/image/upload/v1783522911/016a2900-29a0-4c6c-9b31-4e55f0ab1d94.png"
+            alt="Jingga Tour Logo"
+            referrerPolicy="no-referrer"
+            className={`object-contain rounded-lg transition-all duration-300 ${
+              shouldBeSolid ? 'w-10 h-10' : 'w-8 h-8'
+            }`}
+          />
           <div className="text-left">
             <span className={`font-serif text-white leading-tight block tracking-wide transition-all ${
               shouldBeSolid ? 'text-lg font-extrabold' : 'text-sm font-medium'

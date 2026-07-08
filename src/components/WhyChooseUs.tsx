@@ -36,7 +36,7 @@ export default function WhyChooseUs() {
             className="col-span-6 overflow-hidden rounded-2xl shadow-md aspect-video"
           >
             <img
-              src="/images/wedding_car_1782818377689.jpg"
+              src="/src/assets/images/wedding_car_1782818377689.jpg"
               alt="Premium black wedding car with flower decorations in Bali"
               className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               referrerPolicy="no-referrer"
@@ -51,7 +51,7 @@ export default function WhyChooseUs() {
             className="col-span-6 overflow-hidden rounded-2xl shadow-md aspect-video"
           >
             <img
-              src="/images/bali_friends_1782818331133.jpg"
+              src="/src/assets/images/bali_friends_1782818331133.jpg"
               alt="Happy tourists group in Bali"
               className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               referrerPolicy="no-referrer"
@@ -67,7 +67,7 @@ export default function WhyChooseUs() {
             className="col-span-12 overflow-hidden rounded-3xl shadow-lg aspect-[16/10]"
           >
             <img
-              src="/images/atv_1782818283610.jpg"
+              src="/src/assets/images/atv_1782818283610.jpg"
               alt="Adventure ATV jungle ride in Bali"
               className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               referrerPolicy="no-referrer"
